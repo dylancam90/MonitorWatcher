@@ -4,7 +4,7 @@
 # Configuration
 $monitorId = "GWD1580"
 $utility = "$HOME\Tools\ControlMyMonitor\ControlMyMonitor.exe"
-$logPath = "$HOME\Scripts\MonitorWatcher.log"
+$logPath = "$PSScriptRoot\MonitorWatcher.log"
 
 $brightness = 100
 $pollInterval = 2               # Seconds
