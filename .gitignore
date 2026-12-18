@@ -1,0 +1,15 @@
+# Runtime logs
+*.log
+*.log.*
+
+# Third-party executable and local utility settings
+ControlMyMonitor/
+controlmymonitor/
+ControlMyMonitor.exe
+ControlMyMonitor.cfg
+ControlMyMonitor_lng.ini
+
+# Generated archives and local debug files
+*.zip
+*.tmp
+*.bak
